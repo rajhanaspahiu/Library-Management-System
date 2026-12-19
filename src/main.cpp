@@ -38,8 +38,8 @@ int main() {
             case 5: searchByTitle(library); break;
             case 6: searchByAuthor(library); break;
             case 7: borrowBook(library); break;
-            case 8: cout << "Ende nuk eshte implementuar (Anetari 3).\n"; break;
-            case 9: cout << "Ende nuk eshte implementuar (Anetari 3).\n"; break;
+            case 8: returnBook(library); break;
+            case 9: checkAvailability(library); break;
             case 0:
                 // TODO (Anetari 4): ruaj librat ne fajll ketu
                 cout << "Mirupafshim!\n";

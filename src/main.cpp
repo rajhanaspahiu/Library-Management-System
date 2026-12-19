@@ -1,6 +1,8 @@
 #include <iostream>
 #include "Library.h"
 #include "Utils.h"
+#include "Search.h"
+#include "Borrow.h"
 
 using namespace std;
 
@@ -33,9 +35,9 @@ int main() {
             case 2: library.showBooks(); break;
             case 3: library.editBook(); break;
             case 4: library.deleteBook(); break;
-            case 5: cout << "Ende nuk eshte implementuar (Anetari 2).\n"; break;
-            case 6: cout << "Ende nuk eshte implementuar (Anetari 2).\n"; break;
-            case 7: cout << "Ende nuk eshte implementuar (Anetari 3).\n"; break;
+            case 5: searchByTitle(library); break;
+            case 6: searchByAuthor(library); break;
+            case 7: borrowBook(library); break;
             case 8: cout << "Ende nuk eshte implementuar (Anetari 3).\n"; break;
             case 9: cout << "Ende nuk eshte implementuar (Anetari 3).\n"; break;
             case 0:

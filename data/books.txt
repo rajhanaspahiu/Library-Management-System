@@ -1,0 +1,4 @@
+1|Hamleti|William Shakespeare|1
+2|Lahuta e Malcis|Gjergj Fishta|0
+3|Kronike ne gure|Ismail Kadare|1
+4|Prilli i thyer|Ismail Kadare|1

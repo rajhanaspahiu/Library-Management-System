@@ -3,6 +3,7 @@
 #include "Utils.h"
 #include "Search.h"
 #include "Borrow.h"
+#include "Storage.h"
 
 using namespace std;
 
@@ -24,7 +25,7 @@ int main() {
     Library library;
     int choice;
 
-    // TODO (Anetari 4): ngarko librat nga fajlli ketu
+    loadBooks(library, "data/books.txt");
 
     do {
         showMenu();
@@ -41,7 +42,7 @@ int main() {
             case 8: returnBook(library); break;
             case 9: checkAvailability(library); break;
             case 0:
-                // TODO (Anetari 4): ruaj librat ne fajll ketu
+                saveBooks(library, "data/books.txt");
                 cout << "Mirupafshim!\n";
                 break;
             default: cout << "Zgjedhje e pavlefshme.\n";
